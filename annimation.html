@@ -1,0 +1,42 @@
+
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+#myImage {
+  width: 289px;
+  position: relative;
+}
+</style>
+</head>
+<body bgcolor="red">
+
+<h2>Animation using HTML</h2>
+
+<img id="myImage" src="img.jpg">
+
+<br><br>
+<button onclick="move()"> Animate the pic</button>
+
+<script>
+function move() {
+  var img = document.getElementById("myImage");
+  var position = 0;
+
+  var animation = setInterval(frame, 5);
+
+  function frame() {
+    if (position >= 1350) {
+      clearInterval(animation);
+    } else {
+      position++;
+      img.style.left = position + "px";
+    }
+  }
+}
+</script>
+
+</body>
+</html>
